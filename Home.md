@@ -11,6 +11,7 @@
 
 ## General programming
 1. All indices should zero based. e.g. if a <select> element has sequential numeric values these would be from the series 0,1,2,3,...
+
 ## Database
 1. Naming 
 - table names, column names: all lowercase, use underscores to separate words e.g specimen_id, test_type_id
