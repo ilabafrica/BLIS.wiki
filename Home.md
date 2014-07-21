@@ -12,13 +12,16 @@
 1. [Database Model](#database-model)
 
 # Feature List (Current)
-1. Login - (Password management still missing)
+1. Authentication and Authorization
+ - Login
+ - Logout
 1. User Management
   - Create new user
   - View list of existing users
   - View individual user details
   - Update user details
   - Delete user
+  - ***Password management still missing***
 1. Patient Records
   - Create new patient
   - View list of existing patients
