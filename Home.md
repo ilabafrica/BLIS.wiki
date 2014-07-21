@@ -101,6 +101,6 @@ This applies to Controllers, Models, migration and seeding classes, ...
 [Back to Top](#table-of-contents)
 # Database Model
 ![BLIS Database Design Documentation](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.png)
-Download: [PDF](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.pdf) [MWB](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS.mwb)
+Download: [PDF](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.pdf) [PNG](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.png) [MWB](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS.mwb)
 
 [Back to Top](#table-of-contents)
