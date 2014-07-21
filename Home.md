@@ -20,11 +20,13 @@
 1. Measures - Create, Read, Update and Delete
 1. Specimen Types - Create, Read, Update and Delete
 
+[Back to Top](#table-of-contents)
 # Standards
 
 ## General programming
 1. All indices should zero based. e.g. if a <select> element has sequential numeric values these would be from the series 0,1,2,3,...
 
+[Back to Top](#table-of-contents)
 ## Database
 1. Naming 
 - table names, column names: all lowercase, use underscores to separate words e.g specimen_id, test_type_id
@@ -37,6 +39,7 @@
 1. Table names are in the plural e.g. specimens instead of specimen
 1. Create a migration file for every new table or change to a table. If necessary add the seed data using a separate file. See the [Migrations & Seeding section](http://laravel.com/docs/migrations) of the online Laravel guide.
 
+[Back to Top](#table-of-contents)
 ##PHP Classes
 This applies to Controllers, Models, migration and seeding classes, ...
 
@@ -49,11 +52,13 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. Soft delete(s) preferable to hard delete(s)
 
 
+[Back to Top](#table-of-contents)
 ##The views
 1. Using blade templating engine
 1. All html elements in lowercase
 1. Using bootstrap for css
 
+[Back to Top](#table-of-contents)
 ##HTML and CSS
 1. All CSS should be placed in an external stylesheet file (public/css/)
 1. CSS class names should use hyphens when joining words e.g. ‘user-image’
@@ -76,20 +81,26 @@ This applies to Controllers, Models, migration and seeding classes, ...
   * forms
   */
 ```
+[Back to Top](#table-of-contents)
 ## Javascript
 1. Using jquery
 1. All javascript code should be in external files (public/js/)
 
+[Back to Top](#table-of-contents)
 ## Github
 1. Create an issue for each change you want to make.
 1. Create a branch from the master for the same change. The branch name should be descriptive
 1. Once fixed, create a pull request asking a specific person to review the feature.
 1. Reviewed and approved features should be merged back to the master and the branch deleted.
 
+[Back to Top](#table-of-contents)
 ## Tests
 1. Every feature should have an accompanying test
 1. A feature should pass all tests before it is merged into the master branch
 
+[Back to Top](#table-of-contents)
 # Database Model
 ![BLIS Database Design Documentation](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.png)
 [PDF](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.pdf) [MWB](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS.mwb)
+
+[Back to Top](#table-of-contents)
