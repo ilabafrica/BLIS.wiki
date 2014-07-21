@@ -1,14 +1,14 @@
 # Table of Contents
 1. [Feature List (Current)](#feature-list-current)
 1. [Standards](#standards)
- 1. General programming
- 1. Database
- 1. PHP Classes
- 1. The views
- 1. HTML and CSS
- 1. Javascript
- 1. Github
- 1. Tests
+ 1. [General Programming](#general-programming)
+ 1. [Database](#database)
+ 1. [PHP Classes](#php-classes)
+ 1. [The views](#the-views)
+ 1. [HTML and CSS](#html-and-csss)
+ 1. [Javascript](#javascript)
+ 1. [Github](#github)
+ 1. [Tests](#tests)
 1. [Database Model](#database-model)
 
 # Feature List (Current)
