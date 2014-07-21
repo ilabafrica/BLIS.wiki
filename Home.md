@@ -4,7 +4,7 @@
  1. [General Programming](#general-programming)
  1. [Database](#database)
  1. [PHP Classes](#php-classes)
- 1. [The views](#the-views)
+ 1. [The views](#laravel-views)
  1. [HTML and CSS](#html-and-csss)
  1. [Javascript](#javascript)
  1. [Github](#github)
