@@ -86,7 +86,7 @@ This applies to Controllers, Models, migration and seeding classes, ...
 
 
 [Back to Top](#table-of-contents)
-##The views
+##Laravel views
 1. Using blade templating engine
 1. All html elements in lowercase
 1. Using bootstrap for css
