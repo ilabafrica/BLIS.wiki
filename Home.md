@@ -78,3 +78,5 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. A feature should pass all tests before it is merged into the master branch
 
 # Database Model
+![BLIS Database Design Documentation](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.png)
+[PDF](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.pdf) [MWB](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS.mwb)
