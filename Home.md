@@ -77,3 +77,4 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. Every feature should have an accompanying test
 1. A feature should pass all tests before it is merged into the master branch
 
+# Database Model
