@@ -1,3 +1,8 @@
+# Table of Contents
+1. Feature List (Current)
+1. Standards
+1. Database Model
+
 # Feature List (Current)
 1. Login - (Password management still missing)
 1. User Management - Create, Read, Update and Delete
