@@ -97,7 +97,7 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. CSS class names should use hyphens when joining words e.g. ‘**user-image**’
 1. Indent for readability in order of precedence e.g.
 ```css
-  form-group{}
+  .form-group{}
   .form-group.actions-row{}
       .form-group > label{}
       .form-group .form-control{}
@@ -109,7 +109,7 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. Use contextual elements such as **\<strong>** and **\<em>** instead of **\<b>** or **\<i>**
 1. Page layout should be done from the CSS file. Do not use **\&nbsp;** for spacing. If done properly there should be no need to use **\<br>** either.
 1. Comments: Include the section name e.g.
-```
+```css
  /**
   * forms
   */
