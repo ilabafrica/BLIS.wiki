@@ -57,31 +57,31 @@
 # Standards
 
 ## General programming
-1. All indices should zero based. e.g. if a <select> element has sequential numeric values these would be from the series 0,1,2,3,...
+1. All indices should zero based. e.g. if a **\<select>** element has sequential numeric values these would be from the series 0,1,2,3,...
 
 [Back to Top](#table-of-contents)
 ## Database
 1. Naming 
-- table names, column names: all lowercase, use underscores to separate words e.g specimen_id, test_type_id
+- table names, column names: all lowercase, use underscores to separate words e.g **specimen_id**, **test_type_id**
 - names with abbreviations may be treated differently 
-  e.g. targetTAT makes more sense
+  e.g. **targetTAT** makes more sense
 - better long names that makes sense
-1. Use of appropriate field type e.g. ‘SMALLINT’ instead of ‘STRING’ for age 
-1. If a primary key is necessary on a table it should be the first column and should be named 'id'. It should be unsigned.
-1. When this id is referenced in another table (as a foreign key) it should be called 'tablename_id'
-1. Table names are in the plural e.g. specimens instead of specimen
+1. Use of appropriate field type e.g. ‘**SMALLINT**’ instead of ‘**STRING**’ for age 
+1. If a primary key is necessary on a table it should be the first column and should be named '**id**'. It should be unsigned.
+1. When this id is referenced in another table (as a foreign key) it should be called '***tablename*_id**'
+1. Table names are in the plural e.g. **specimens** instead of **specimen**
 1. Create a migration file for every new table or change to a table. If necessary add the seed data using a separate file. See the [Migrations & Seeding section](http://laravel.com/docs/migrations) of the online Laravel guide.
 
 [Back to Top](#table-of-contents)
 ##PHP Classes
 This applies to Controllers, Models, migration and seeding classes, ...
 
-1. Class names always begins with uppercase e.g. CreateTestTypeMeasureTable
-1. When combining words every word begins with uppercase. Do not use underscores e.g. SpecimenType as opposed to Specimen_type
-1. Method or Function names begin in lowercase and words join in uppercase e.g. getSpecimenTypes()
+1. Class names always begins with uppercase e.g. **CreateTestTypeMeasureTable**
+1. When combining words every word begins with uppercase. Do not use underscores e.g. **SpecimenType** as opposed to **Specimen_type**
+1. Method or Function names begin in lowercase and words join in uppercase e.g. **getSpecimenTypes()**
 1. Provide descriptive class and function comments before their definitions
-1. Variable names  - begin in lowercase. Multiple words should begin in upper case e.g. specimenType
-1. Better long names that makes sense e.g. specimenType instead of speTyp
+1. Variable names  - begin in lowercase. Multiple words should begin in upper case e.g. **specimenType**
+1. Better long names that makes sense e.g. **specimenType** instead of **speTyp**
 1. Soft delete(s) preferable to hard delete(s)
 
 
@@ -94,7 +94,7 @@ This applies to Controllers, Models, migration and seeding classes, ...
 [Back to Top](#table-of-contents)
 ##HTML and CSS
 1. All CSS should be placed in an external stylesheet file (public/css/)
-1. CSS class names should use hyphens when joining words e.g. ‘user-image’
+1. CSS class names should use hyphens when joining words e.g. ‘**user-image**’
 1. Indent for readability in order of precedence e.g.
 ```css
   form-group{}
