@@ -1,7 +1,7 @@
 # Table of Contents
-1. Feature List (Current)
-1. Standards
-1. Database Model
+1. [Feature List (Current)](#feature-list-current)
+1. [Standards](#standards)
+1. [Database Model](#database-model)
 
 # Feature List (Current)
 1. Login - (Password management still missing)
