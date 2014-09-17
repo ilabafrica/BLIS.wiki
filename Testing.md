@@ -10,6 +10,8 @@ The DB is in memory sqlite, its [harder, better, faster stronger](https://www.yo
 
 Currently we are testing controllers, since most of the functionality lives there. 
 
+- To do: Test models and views
+
 Here are a few steps to follow when testing, this is not exhaustive please experiment with other ways.
 
 1. Create your test class and extend Testcase.
