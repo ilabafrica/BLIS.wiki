@@ -28,4 +28,7 @@ Here are a few steps to follow when testing, this is not exhaustive please exper
   - `assertRedirectedToRoute()` test that your function redirected properly
   - `assertSessionHasErrors('email')` check that the session has errors for a particular key.
 
+
+Generally create the test then make the functionality, if you get an error create a test that fails, fix the error and make sure the test passes.
+
 More info in the [laravel docs here](http://laravel.com/docs/testing)
