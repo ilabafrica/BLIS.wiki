@@ -10,7 +10,7 @@ All words in the Views should be placed in `messages.php`, custom validation mes
 
 1. Open the messages.php and places your word `'login' => 'Login',` 
 
-   -In the view do `{{trans('messages.login')}}` which will output `Login`
+   - In the view do `{{trans('messages.login')}}` which will output `Login`
 
 1. Pluralization? In `messages.php` add `'user' => 'User|Users'`
 
