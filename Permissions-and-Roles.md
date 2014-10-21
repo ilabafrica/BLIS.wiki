@@ -8,7 +8,7 @@ Permissions and roles prevent certain users from doing certain things. Entrust i
 
 * Check if user has a role and permission? `$user->ability(['Doctor'], ['can_edit'])`
 
-* Limit routes to a specific permission, there is a new `checkPerms` filter, pass it the permission, hivi
+* Limit routes to a specific permission, there is a new `checkPerms` filter, pass it the permission, as shown below
 
  `array("before" => "checkPerms:manage_users") ...`
 
