@@ -5,7 +5,7 @@
  1. [Database](#database)
  1. [PHP Classes](#php-classes)
  1. [The views](#laravel-views)
- 1. [HTML and CSS](#html-and-csss)
+ 1. [HTML and CSS](#html-and-css)
  1. [Javascript](#javascript)
  1. [Github](#github)
  1. [Tests](#tests)
