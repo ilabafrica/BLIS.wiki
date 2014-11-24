@@ -125,6 +125,7 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. Create a branch from the master for the same change. The branch name should be descriptive
 1. Once fixed, create a pull request asking a specific person to review the feature.
 1. Reviewed and approved features should be merged back to the master and the branch deleted.
+1. You can link to a line of code, or a section of code by reading [here](https://gist.github.com/briankip/c2fb1d40873fc644ed66)
 
 [Back to Top](#table-of-contents)
 ## Tests
