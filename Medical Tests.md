@@ -19,5 +19,5 @@ All elements to be tested are selected in this page after which the new test req
 #####iii). By use of an external system 
 
 ### Test Details
-This is a UI used for viewing the details of a test and making any changes which might have been captured wrongly during the test ordering.
+This is UI used for viewing the details of a test and making any changes which might have been captured wrongly during the test ordering.
 ![Test details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Test%20details%20kblis%204.PNG)
