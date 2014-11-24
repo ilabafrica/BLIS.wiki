@@ -3,7 +3,9 @@
 - How do we dynamically add new functionality to handle new analyzers?
   By adding a *plugins*.
 - Can *kBLIS* fetch results from different analyzers of the same type? e.g. CELTAC1 in Ward 1 and CELTAC2 in Ward 2.
-  Yes. That's why we have 2 buttons. ![New Driver](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-driver.png) is for adding the driver (common to all machines of the same type). ![New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-equipment.png) is for specifying the physical location of the machine.
+  Yes. That's why we have 2 buttons. 
+  - ![New Driver](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-driver.png) is for adding the driver (common to all machines of the same type).
+  - ![New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-equipment.png) is for specifying the physical location of the machine.
 
 #### Implementation
 
