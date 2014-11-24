@@ -11,5 +11,9 @@ Below is the first interface during the testing process. It includes the already
 ![Booking a Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/TestKblis%201.PNG)
 
 ### New Test Request
-All the...
+The iBLIS system can accept and initiate test requests through different approaches.
+######i). By use of the test list 
+All elements to be tested are selected in this page after which the new test request is saved.
 ![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
+#####ii). By use of the patients details page
+#####iii). By use of an external system 
