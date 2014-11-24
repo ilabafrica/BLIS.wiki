@@ -4,7 +4,7 @@ Different medical systems have distinct stages and processes of conducting medic
 After receiving test request from a patient or other embedded systems the immediate step is to book for the test via the laboratory system. The initial stage of capturing the test details is most important stage.  In essence, accurate data capturing will streamline the logical steps to ensure that what you test is what you meant to test, and that the final test report meets the client’s needs and expectations.
 
 ### Ordering for a Test
-For a test order to be initiated the patient must be registered in the system via the new patient interface. This will provide the patient ID which in-turn will be used for ordering the test.
+For a test order to be initiated the patient must be registered in the system via the patient interface. This will provide the patient ID which in-turn will be used for ordering the test. Test order can also be requested from an external system.
 
 ### Test Booking UI
 Below is the first interface during the testing process. It includes the already ordered tests, tests status and a button for initializing new test order
