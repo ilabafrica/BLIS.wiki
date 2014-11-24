@@ -1,30 +1,36 @@
-### Instrumentation UI
-This can be accessed from the `Lab Configuration > Equipment`
+#### Instrumentation UI
+This can be accessed from the `Lab Configuration > Equipment` side menu.
 
-#### View a listing of all configured equipment
+1. **List Equipment**
 
-![List Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/list-equipment.png)
+The default page shows a list of all Equipment already configured for use.
 
-#### View the details of any of the listed equipment
+![List Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-list.png)
 
-![View Equipment Details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/equipment-details.png)
+2. **View Equipment Details**
 
-#### Edit the details of any of the listed equipment
+Clicking the 'View' button displays the details of the listed equipment.
 
-![Edit Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/edit-equipment.png)
+![View Equipment Details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-details.png)
 
-- The `Select Test Types` section lists all the tests configured on the system.
-- The checkbox alongside each test shows which ones the given equipment can perform.
-- The textbox alongside each test holds a the name of the class that tells BLIS how to fetch the data from the equipment. This class must have been created and included in an appropriate location on the system e.g. `/app/kblis/instrumentation/`.
+3. **Edit Equipment**
 
-#### Add new equipment
+The "Edit" button allow for changing the details of the listed equipment including:
+- name
+- description
+- ip address
+- host name
 
-![Add New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/new-equipment.png)
+![Edit Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-edit.png)
 
-#### Delete existing equipment
+4. **Add New Equipment**
+
+![Add New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-add.png)
+
+5. **Delete existing equipment**
 
 - Click the **DELETE** button on the equipment index page
 
 
-### Implementation
+#### Implementation
 BLIS interfaces with the connected equipment courtesy of a class file that extends the `AbstractInstrumentor` class which in turn implements the `InstrumentorInterface`. A sample file is provided (*CeltacWBC.php*) showing the format in which BLIS expects the result of the `getResult()` method.
