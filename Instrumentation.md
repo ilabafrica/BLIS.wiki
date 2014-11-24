@@ -11,6 +11,8 @@
 
 BLIS interfaces with the connected equipment courtesy of a class file that extends the `AbstractInstrumentor` class which in turn implements the `InstrumentorInterface`. A sample file is provided (*CeltacWBC.php*) showing the format in which BLIS expects the result of the `getResult()` method.
 
+On importation, plugin files a copied to the `app/kblis/plugins/` directory. From there, they can be loaded into the application via [psr-4](http://stackoverflow.com/questions/22803419/why-use-a-psr-0-or-psr-4-autoload-in-composer-if-classmap-is-actually-faster).
+
 #### Instrumentation UI
 This can be accessed from the `Lab Configuration > Equipment` side menu.
 
