@@ -11,3 +11,4 @@ Below is the first interface during the testing process. It includes the already
 ![Booking a Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/TestKblis%201.PNG)
 
 ### New Test Request
+![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
