@@ -18,7 +18,7 @@ All elements to be tested are selected in this page after which the new test req
 #####ii). By use of the patient's details page
 ...
 #####iii). By use of an external system
-... 
+A test can also be booked via an external system. iBLIS will have a module through which a test order can be invoked by multiple external systems. This will only happen if the the systems can integrate and map fully with iBLIS. System configuration and integration with iBLIS will depend on the available systems in any given hospital. All the embedded systems will fully be tested to ensure a smooth running of iBLIS and the particular system at stake before inter-dependability can be authorized.
 
 ### Test Details
 This UI is used for viewing the details of a test and making any changes which might have been captured wrongly during the test process.It is also shows the all the changes made right from the time a new test is ordered till the test results are verified. These processes include; Accept or reject test, accept or reject a specimen, start a test, enter results and reject result.
