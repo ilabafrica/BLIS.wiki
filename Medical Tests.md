@@ -38,10 +38,12 @@ Mistakes can take place during specimen collection. A test can only be started i
 Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through `Tests\Test Status(specimen accepted)\Start\`
 
 ### Refer Sample
-In some cases the hospital may not have the capability to actualize some tests.This will result to the test being referred to another institution for testing. The accepted specimen can be referred via  `Tests\Test Status(Test pending|Specimen accepted )\Refer sample\` or `Tests\Test Status(test started )\Refer sample\`
+In some cases the hospital may not have the capability to actualize some tests.This will result to the test being referred to another institution for testing. The accepted specimen can be referred via  `Tests\Test Status(Test pending|Specimen accepted )\Refer sample\`
 
 ![Refer sample](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Refer%20sample%20kblis%207.PNG)
 
 ### Test Results Acceptance
 After a succesful test the results are then entered into the iBLIS system. This page can be accessed via `Tests\Test Status(test started )\Enter Results\`
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
+
+### Test Verification
