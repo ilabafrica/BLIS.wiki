@@ -30,10 +30,16 @@ This UI is used for viewing the details of a test and making any changes which m
 Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. Before the testing process is started the acceptance of the specimen must be registered in the iBLIS system. This will be achieved through;` Tests\ Test Status(specimen not collected)\ accept\`
 
 ### Rejecting Specimen
-A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through ` Tests\Test Status(specimen accepted)\ reject\`
+Mistakes can take place during specimen collection. A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through ` Tests\Test Status(specimen accepted)\ reject\`
+
 ![Rejecting a test page](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/reject%20test%20kblis%206.PNG)
 
 ### Starting a Test
 Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through `Tests\Test Status(specimen accepted)\Start\`
 
 ### Refer Sample
+In some cases the hospital may not have the capability to actualize some tests.This will result to the test being referred to another institution for testing. The accepted specimen can be referred via `Tests\Test Status(test started )\Refer sample\`
+
+![Refer sample](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Refer%20sample%20kblis%207.PNG)
+
+### Test Results Acceptance
