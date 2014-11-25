@@ -43,3 +43,5 @@ In some cases the hospital may not have the capability to actualize some tests.T
 ![Refer sample](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Refer%20sample%20kblis%207.PNG)
 
 ### Test Results Acceptance
+After a succesful test the results are then entered into the iBLIS system. This page can be accessed via `Tests\Test Status(test started )\Enter Results\`
+![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
