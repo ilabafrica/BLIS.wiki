@@ -25,3 +25,15 @@ A test can also be booked via an external system. iBLIS will have a module throu
 ### Test Details
 This UI is used for viewing the details of a test and making any changes which might have been captured wrongly during the test process.It is also shows the all the changes made right from the time a new test is ordered till the test results are verified. These processes include; Accept or reject test, accept or reject a specimen, start a test, enter results and reject result.
 ![Test details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Test%20details%20kblis%204.PNG)
+
+### Specimen Acceptance
+Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. Before the testing process is started the acceptance of the specimen must be registered in the iBLIS system. This will be achieved through;` Tests\ Test Status(specimen not collected)\ accept\`
+
+### Rejecting Specimen
+A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through ` Tests\Test Status(specimen accepted)\ reject\`
+![Rejecting a test page](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/reject%20test%20kblis%206.PNG)
+
+### Starting a Test
+Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through `Tests\Test Status(specimen accepted)\Start\`
+
+### Refer Sample
