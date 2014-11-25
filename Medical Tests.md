@@ -43,7 +43,7 @@ In some cases the hospital may not have the capability to actualize some of test
 ![Refer sample](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Refer%20sample%20kblis%207.PNG)
 
 ### Test Results Acceptance and Entering
-After a succesful test the results are then entered into the iBLIS system. This page can be accessed via `Tests\Test Status(test started )\Enter Results\`
+After a succesful test, the results are then recorded into iBLIS. The page can be accessed via `Tests\Test Status(test started )\Enter Results\`
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
 
 If the test results were entered incorrectely they can be edited through `Tests\Test Status(Test completed )\Edit\ Save`
