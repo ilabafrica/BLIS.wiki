@@ -16,7 +16,8 @@ The iBLIS system can accept and initiate test requests through different approac
 All elements to be tested are selected in this page after which the new test request is saved.
 ![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
 ######ii). By use of the patient's details page
-A test can also be booked directly from the patient details page.This page can be accessed after selecting the patient at subject of the tests. The steps are `Patients\ View(actions)\New Test`
+A test can also be booked directly from the patient details page.This page can be accessed after selecting the patient at subject of the tests. Open the page through `Patients\ View(actions)\New Test`
+
 ![Using patient page to invoke a test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/TestpatientKblis%205.PNG)
 ######iii). By use of an external system
 A test can also be booked via an external system. iBLIS will have a module through which a test order can be invoked by multiple external systems. This will only happen if the systems can integrate and map fully with iBLIS. External system configuration and integration with iBLIS will depend on the available systems in any given hospital. All the embedded systems will fully be tested to ensure a smooth running of iBLIS and the particular system at stake before inter-dependability can be authorized.
