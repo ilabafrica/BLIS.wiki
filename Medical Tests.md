@@ -12,7 +12,7 @@ Below is the first interface during the testing process. There several search fi
 
 ### New Test order
 The iBLIS system can accept and initiate test requests through different approaches.
-######i). By use of the Test Link
+######i). By use of the Tests Link
 The step below shows how ordering a test from the default tests page can be achieved. 
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
