@@ -16,8 +16,8 @@ The iBLIS system can accept and initiate test requests through different approac
 The step below shows how ordering a test from the default tests page can be achieved. 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 1. Click the `New Test` button to order the test.
-1. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG.
-1. In the New test page, input the requesting `physician` name and from the listed tests select the desired test.![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG.
+1. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
+1. In the New test page, input the requesting `physician` name and from the listed tests select the desired test.![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
 1. Click the save button. 
 
 ######ii). By use of the patient's details page
