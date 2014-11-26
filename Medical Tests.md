@@ -13,12 +13,12 @@ Below is the first interface during the testing process. There several search fi
 ### New Test order
 The iBLIS system can accept and initiate test requests through different approaches.
 ######i). By use of the Test Link 
-All elements to be tested are selected in this page after which the new test request is saved.
+1. All elements to be tested are selected in this page after which the new test request is saved.
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 1. Click the `New Test` button to order the test.
 1. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
 1. In the New test page, input the requesting pysisian name and from the listed tests select the desired test.
-Click the save button 
+1. Click the save button 
 ![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
 ######ii). By use of the patient's details page
 A test can be booked directly from the patient details page.This page can be accessed after selecting the patient at subject of the tests. 
