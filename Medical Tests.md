@@ -58,7 +58,7 @@ Mistakes can take place during specimen collection. A test can only be started i
 2. Select the test of interest and check where Test Status is `specimen accepted`.
 3. Click on the button `Reject` to disapprove the specimen.
 
-![Rejecting a test page](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/reject%20test%20kblis%206.PNG)
+![Rejecting a test page](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2014.PNG)
 
 ### Starting a Test
 Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through;
