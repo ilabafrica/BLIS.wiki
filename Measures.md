@@ -22,4 +22,8 @@ For Numeric ranges
 
 ![Numeric Range](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-numeric.png)
 
-Click the update measure button to save changes 
+Click
+![Add New Range](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/add-range.png)
+to add a measure range and
+![Update Measure](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/update.png)
+to save changes
