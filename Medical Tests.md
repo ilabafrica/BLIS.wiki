@@ -83,7 +83,7 @@ After a succesful test, the results are then recorded into iBLIS. The page can b
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
 
 ### Editing Test Results
-If the test results were entered incorrectly they can be edited through `Tests\Test Status(Test completed )\Edit\ Save`
+If the test results were entered incorrectly they can be edited through; 
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test whose results is to be edited and test status is `completed`.
