@@ -18,7 +18,7 @@ The step below shows how ordering a test from the default tests page can be achi
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Click the `New Test` button to launch the test order.
 3. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
-4. In the New test page, input the `visit type` and the requesting `physician` name and from the listed tests select the desired test.![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
+4. In the New test page, input the `visit type`, the requesting `physician` and from the listed tests, select the desired test(s).![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
 5. Click the save button. 
 
 ######ii). By use of the patient's details page
@@ -35,32 +35,63 @@ A test can be booked directly from the patient details page.This page can be acc
 A test can also be booked via an external system. iBLIS will have a module through which a test order can be invoked by multiple external systems. This will only happen if the systems can integrate and map fully with iBLIS. External system configuration and integration with iBLIS will depend on the available systems in any given hospital. All the embedded systems will fully be tested to ensure a smooth running of iBLIS and the particular system at stake before inter-dependability can be authorized.
 
 ### Test Details
-This UI is used for viewing the details of a test and making any changes which might have been captured wrongly during the test process.It is also shows the all the changes made right from the time a new test is ordered till the test results are verified. These processes include; Accept or reject test, accept or reject a specimen, start a test, enter results and reject result.
+This UI is used for viewing the details of a test and making any changes which might have been captured wrongly during the test process.It is also shows the all the changes made right from the time a new test is ordered till the test results are verified. These processes include; Test Status, Accept or reject test, accept or reject a specimen, start a test, enter results and reject result.
 ![Test details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Test%20details%20kblis%204.PNG)
 
 ### Specimen Acceptance
-Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. The type of the specimen sample can vary from one test to another this can be changed via `Tests\ Test Status(specimen not collected)\change\`. Before the testing process is started the acceptance of the specimen must be registered in the iBLIS system. This will be achieved through;` Tests\ Test Status(specimen not collected)\ accept\`
+Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. The type of the specimen sample can vary from one test to another. To change this;
+ 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+ 2. Select the test of interest and check where Test Status is `specimen not collected`.
+ 3. Click on the button `change` and choose the desired specimen type.![Change specimen](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2012.PNG)
+ 4. Click `Save` 
+Before the testing process is started the acceptance of the specimen must be registered in the iBLIS system. This will be achieved through;
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test of interest and check where Test Status is `specimen not collected`.
+3. Click on the button `Accept` to acknowledge the specimen.
+4. This will change the specimen status to started and the button to `Start` the test will show.![Accepted](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2013.PNG)
 
 ### Specimen Rejection
-Mistakes can take place during specimen collection. A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through ` Tests\Test Status(specimen accepted)\ reject\`
+Mistakes can take place during specimen collection. A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through;
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test of interest and check where Test Status is `specimen accepted`.
+3. Click on the button `Reject` to disapprove the specimen.
 
 ![Rejecting a test page](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/reject%20test%20kblis%206.PNG)
 
 ### Starting a Test
-Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through `Tests\Test Status(specimen accepted)\Start\`
+Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through;
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test of interest and check where Test Status is `Specimen Accepted`.
+3. Click on the button `Start` to commence the testing process.
 
 ### Referring a Test
-In some cases the hospital may not have the capability to actualize some of tests.This will result to the test being referred to another medical institution for testing. The accepted specimen can be referred via  `Tests\Test Status(Test pending|Specimen accepted )\Refer sample\`
+In some cases the hospital may not have the capability to actualize some of tests.This will result to the test being referred to another medical institution for testing. The accepted specimen can be referred via;
+
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test of interest and check where Test Status is `Test Pending` and specimen is accepted.
+3. Click on the button `Refer Sample`.
 
 ![Refer sample](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Refer%20sample%20kblis%207.PNG)
 
 ### Test Results Acceptance and Entering
-After a succesful test, the results are then recorded into iBLIS. The page can be accessed via `Tests\Test Status(test started )\Enter Results\`
+After a succesful test, the results are then recorded into iBLIS. The page can be accessed via;
+
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test of that its results are inn.
+3. Click on the button `Enter Results` to feed the results into the system.
+
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
 
-If the test results were entered incorrectely they can be edited through `Tests\Test Status(Test completed )\Edit\ Save`
+### Editing Test Results
+If the test results were entered incorrectly they can be edited through `Tests\Test Status(Test completed )\Edit\ Save`
+
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test whose results is to be edited and test status is `completed`.
+3. Click on the button `Edit` to make the changes.
 
 ![Editing](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Editing%20kblis%209.PNG)
+
+
 
 ### Test Verification
 ...
