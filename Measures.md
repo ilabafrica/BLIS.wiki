@@ -1,12 +1,25 @@
-#### Test Results Interpretation
+#### DB Structure
+
 The measure ranges and interpretations are in the measure_ranges table
+
+#### Measure UI
+
+Allows you to add and edit measures, and specify the interpretation for multiple ranges of measure values for each measure. 
 ![Measures](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-index.png)
-Allows you to specify the interpretation for multiple ranges of values for each measure. 
-To add a test result interpretation, create the measure if it doesn't exist or click the edit button of an entry
-The current interpretations are shown if any
-Add or Edit appropraitely
+
+To add or edit click the 
+![Add](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/add.png)
+or 
+![Edit](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/edit.png)
+button of an entry
+
+The current interpretations are shown if any, **Add** or **Edit** appropraitely.
+
 For Alphanumeric ranges
 ![Alphanumeric Range](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-alphanumeric.png)
+
 For Numeric ranges
+
 ![Numeric Range](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-numeric.png)
+
 Click the update measure button to save changes 
