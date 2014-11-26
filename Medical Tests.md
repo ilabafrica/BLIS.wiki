@@ -14,6 +14,7 @@ Below is the first interface during the testing process. There several search fi
 The iBLIS system can accept and initiate test requests through different approaches.
 ######i). By use of the Test Link
 The step below shows how ordering a test from the default tests page can be achieved. 
+
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Click the `New Test` button to order the test.
 3. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
