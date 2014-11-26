@@ -12,8 +12,8 @@ Below is the first interface during the testing process. There several search fi
 
 ### New Test order
 The iBLIS system can accept and initiate test requests through different approaches.
-######i). By use of the Test Link 
-1. All elements to be tested are selected in this page after which the new test request is saved.
+######i). By use of the Test Link
+The step below shows how ordering a test from the default tests page can be achieved. 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 1. Click the `New Test` button to order the test.
 1. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
@@ -23,12 +23,13 @@ The iBLIS system can accept and initiate test requests through different approac
 ######ii). By use of the patient's details page
 A test can be booked directly from the patient details page.This page can be accessed after selecting the patient at subject of the tests. 
 
-1. Click on the Patients link on the side bar navigation menu on the left of the screen.
+1. Click on the `Patients` link on the side bar navigation menu on the left of the screen.
 
 1. Identify the desired patient and click the corresponding View button to load the Patient Details page.
-
-1. On the Patient Details page, click the New Test button.
 ![Using patient page to invoke a test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/TestpatientKblis%205.PNG)
+
+1. On the Patient Details page, click the `New Test` button.
+
 ######iii). By use of an external system
 A test can also be booked via an external system. iBLIS will have a module through which a test order can be invoked by multiple external systems. This will only happen if the systems can integrate and map fully with iBLIS. External system configuration and integration with iBLIS will depend on the available systems in any given hospital. All the embedded systems will fully be tested to ensure a smooth running of iBLIS and the particular system at stake before inter-dependability can be authorized.
 
