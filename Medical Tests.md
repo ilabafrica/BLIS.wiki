@@ -48,6 +48,8 @@ After a succesful test, the results are then recorded into iBLIS. The page can b
 
 If the test results were entered incorrectely they can be edited through `Tests\Test Status(Test completed )\Edit\ Save`
 
+![Editing](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Editing%20kblis%209.PNG)
+
 ### Test Verification
 ...
 ### Test Report Generation
