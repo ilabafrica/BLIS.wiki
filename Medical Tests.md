@@ -43,7 +43,8 @@ Once a test has been created the next stage is to collect specimen. The specimen
  1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
  2. Select the test of interest and check where Test Status is `specimen not collected`.
  3. Click on the button `change` and choose the desired specimen type.![Change specimen](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2012.PNG)
- 4. Click `Save` 
+ 4. Click `Save`. 
+
 Before the testing process is started the acceptance of the specimen must be registered in the iBLIS system. This will be achieved through;
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `specimen not collected`.
@@ -52,6 +53,7 @@ Before the testing process is started the acceptance of the specimen must be reg
 
 ### Specimen Rejection
 Mistakes can take place during specimen collection. A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through;
+
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `specimen accepted`.
 3. Click on the button `Reject` to disapprove the specimen.
@@ -60,6 +62,7 @@ Mistakes can take place during specimen collection. A test can only be started i
 
 ### Starting a Test
 Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through;
+
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `Specimen Accepted`.
 3. Click on the button `Start` to commence the testing process.
