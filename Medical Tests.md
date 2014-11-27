@@ -80,7 +80,7 @@ In some cases the hospital may not have the capability to actualize some of test
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `Test Pending` and specimen is accepted.
-3. Click on the button ![Refer Sample button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2023.PN).
+3. Click on the button ![Refer Sample button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2023.PNG).
 
 ![Refer sample](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Refer%20sample%20kblis%207.PNG)
 
