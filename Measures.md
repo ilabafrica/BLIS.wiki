@@ -7,6 +7,7 @@ Allows you to add and edit measures, and specify the interpretation for multiple
 ![Measures](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-index.png)
 
 1. **Adding a new measure**
+
    To add click the 
    ![Add](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/add.png)
    button to see:
@@ -27,6 +28,7 @@ Allows you to add and edit measures, and specify the interpretation for multiple
    to save changes
 
 1. **Editing a measure**
+
    To edit click the 
    ![Edit](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/edit.png)
    button of an entry
@@ -35,6 +37,7 @@ Allows you to add and edit measures, and specify the interpretation for multiple
    range values with thier interpretations(where applicable) as required
 
 1. **Deleting a measure**
+
    To delete click the 
    ![Edit](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/delete.png)
    button of an entry
