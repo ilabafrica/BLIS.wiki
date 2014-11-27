@@ -80,7 +80,7 @@ In some cases the hospital may not have the capability to actualize some of test
 After a succesful test, the results are then recorded into iBLIS. The page can be accessed via;
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
-2. Select the test of that its results are inn.
+2. Select the test that whose results are inn.
 3. Click on the button `Enter Results` to feed the results into the system.
 
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
@@ -89,7 +89,7 @@ After a succesful test, the results are then recorded into iBLIS. The page can b
 If the test results were entered incorrectly they can be edited through; 
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
-2. Select the test whose results is to be edited and test status is `completed`.
+2. Select the test whose results are to be edited and test status is `completed`.
 3. Click on the button `Edit` to make the changes.
 
 ![Editing](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Editing%20kblis%209.PNG)
