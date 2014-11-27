@@ -6,15 +6,15 @@ Latest Change: The measure ranges(previously on the measure table) and interpret
 Allows you to add and edit measures, and specify the interpretation for multiple ranges of measure values for each measure.
 ![Measures](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-index.png)
 
-1. **Adding a new measure**
+1. **Adding a New Measure**
 
    To add click the 
    ![Add](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/add.png)
    button to see:
-   - For Alphanumeric ranges
+   - For Alphanumeric Ranges
    ![Alphanumeric Range](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-alphanumeric.png)
 
-   - For Numeric ranges
+   - For Numeric Ranges
    ![Numeric Range](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/measure-numeric.png)
 
    Add the measure name, type, unit(for numeric ranges), 
@@ -27,7 +27,7 @@ Allows you to add and edit measures, and specify the interpretation for multiple
    ![Update Measure](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/update.png)
    to save changes
 
-1. **Editing a measure**
+1. **Editing a Measure**
 
    To edit click the 
    ![Edit](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/edit.png)
@@ -36,7 +36,7 @@ Allows you to add and edit measures, and specify the interpretation for multiple
    description and 
    range values with thier interpretations(where applicable) as required
 
-1. **Deleting a measure**
+1. **Deleting a Measure**
 
    To delete click the 
    ![Edit](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/test_catalog/delete.png)
