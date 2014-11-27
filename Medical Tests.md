@@ -7,7 +7,7 @@ After receiving test request from a patient or other embedded systems the immedi
 For a test order to be initiated the patient must be registered in the system via the patient interface. This will provide the patient details which in-turn will be used for ordering the test. Test order can also be requested from an external system.
 
 ### Test Booking UI
-Below is the first interface during the testing process. There several search fields on UI. The first one allow you to filter the test based on the test type, the second one will allow you to filter using test status and third one will use date as the filtering criteria. It includes the already ordered tests, tests status and a ![New test button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2010.PNG) tab for initializing new test order
+Below is the first interface during the testing process. There several search fields on UI. The first one allow you to filter the test based on the test type, the second one will allow you to filter using test status and third one will use date as the filtering criteria. It includes the already ordered tests, tests status and a ![New test button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2010.PNG) button for initializing new test order
 ![Booking a Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/TestKblis%201.PNG)
 
 ### New Test order
@@ -16,8 +16,8 @@ The iBLIS system can accept and initiate test requests through different approac
 The step below shows how ordering a test from the default tests page can be achieved. 
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
-2. Click the `New Test` tab to launch the test order.
-3. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` tab to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
+2. Click the `New Test` button to launch the test order.
+3. Select the desired patient by tying the patient `Id or Name` or by clicking the `GO` button to list the available patients.![patient selection](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2011.PNG)
 4. In the New test page, input the `visit type`, the requesting `physician` and from the listed tests, select the desired test(s).![Ordering New Test](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Newtest%20kblis%203.PNG)
 5. Click the save button. 
 
@@ -73,7 +73,7 @@ A test can only be started if the collected specimen is authentic. Once the spec
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `Specimen Accepted`.
-3. Click on the ![Start button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2020.PNG) tab to commence the testing process.
+3. Click on the ![Start button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2020.PNG) button to commence the testing process.
 
 ### Referring a Test
 In some cases the hospital may not have the capability to actualize some of tests.This will result to the test being referred to another medical institution for testing. The accepted specimen can be referred via;
@@ -109,6 +109,6 @@ Once the test is verified, is can be given `verified indicator` on the system by
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test whose results are to be verified and test status is `completed`.
-3. Click on the `Verify` tab  to proceed to the test details page.
+3. Click on the `Verify` button to proceed to the test details page.
 4. Click on the ![button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2015.PNG) button on the test details page to commit the verification.
 ![verified](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2014.PNG)
