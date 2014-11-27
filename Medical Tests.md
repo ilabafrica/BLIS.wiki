@@ -39,7 +39,7 @@ This UI is used for viewing the details of a test and making any changes which m
 ![Test details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Test%20details%20kblis%204.PNG)
 
 ### Specimen Change
-Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. The type of the specimen sample can vary from one test to another. To change from one specimen to another follow the steps below;
+Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. The type of the specimen sample can vary from one test to another. To change from one specimen type to another follow the steps below;
 
  1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
  2. Select the test of interest and check where Test Status is `specimen not collected`.
@@ -55,7 +55,7 @@ Before the testing process is started the acceptance of the specimen must be reg
 4. This will change the specimen status to started and the button to `Start` the test will show.![Accepted](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2013.PNG)
 
 ### Specimen Rejection
-Mistakes can take place during specimen collection. A test can only be started if the collected specimen is authentic. If the collected specimen can not progress to testing due to various reasons it can then be rejected through;
+Specimen can be rejected on several levels in iBLIS. The first level is during specimen collection. Mistakes can be made hence making the specimen invalid. On other occasions the specimen samples can be damaged or contaminated during testing.This too invalidates the specimen. Finally, the specimen can be rejected because the test results do not conform with what is expected.  If the collected specimen can not progress to testing and actualize the test due to various reasons it can then be rejected through;
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `specimen accepted`.
@@ -64,7 +64,7 @@ Mistakes can take place during specimen collection. A test can only be started i
 ![Rejecting a test page](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2014.PNG)
 
 ### Starting a Test
-Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through;
+A test can only be started if the collected specimen is authentic. Once the specimen is verified and allowed to proceed to testing.The testing process can be given a green light to commence through;
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `Specimen Accepted`.
@@ -89,7 +89,7 @@ After a succesful test, the results are then recorded into iBLIS. The page can b
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
 
 ### Editing Test Results
-If the test results were entered incorrectly they can be edited through; 
+If the test results were entered incorrectly they can be edited.This can only be done before test verification. Follow the steps below to edit test results;
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test whose results are to be edited and test status is `completed`.
@@ -97,10 +97,13 @@ If the test results were entered incorrectly they can be edited through;
 
 ![Editing](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Editing%20kblis%209.PNG)
 
-
-
 ### Test Verification
-...
-### Test Report Generation
-...
-### Results Dispatch
+
+A test can only be verified if all the above processes and conditions are correctly actualized. The verification will be done by an experienced medical personnel.The results will be compared against preset criteria designed for verifying the particular test.
+Once the test is verified, is can be given `verified indicator` on the system by;
+
+1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
+2. Select the test whose results are to be verified and test status is `completed`.
+3. Click on the button `Verify` to proceed to the test details page.
+4. Click on the button `IMG` on the test details page to commit the verification.
+
