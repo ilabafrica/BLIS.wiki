@@ -38,14 +38,17 @@ A test can also be booked via an external system. iBLIS will have a module throu
 This UI is used for viewing the details of a test and making any changes which might have been captured wrongly during the test process.It is also shows the all the changes made right from the time a new test is ordered till the test results are verified. These processes include; Test Status, Accept or reject test, accept or reject a specimen, start a test, enter results and reject result.
 ![Test details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Test%20details%20kblis%204.PNG)
 
-### Specimen Acceptance
-Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. The type of the specimen sample can vary from one test to another. To change this;
+### Specimen Change
+Once a test has been created the next stage is to collect specimen. The specimen is  collected and verified. The type of the specimen sample can vary from one test to another. To change from one specimen to another follow the steps below;
+
  1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
  2. Select the test of interest and check where Test Status is `specimen not collected`.
  3. Click on the button `change` and choose the desired specimen type.![Change specimen](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2012.PNG)
  4. Click `Save`. 
 
+### Specimen Acceptance
 Before the testing process is started the acceptance of the specimen must be registered in the iBLIS system. This will be achieved through;
+
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test of interest and check where Test Status is `specimen not collected`.
 3. Click on the button `Accept` to acknowledge the specimen.
