@@ -1,6 +1,6 @@
 #### DB Structure
 
-The measure ranges and interpretations are in the measure_ranges table
+Latest Change: The measure ranges(previously on the measure table) and interpretations are in the measure_ranges table
 
 #### Measure UI
 
