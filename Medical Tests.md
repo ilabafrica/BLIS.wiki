@@ -89,7 +89,7 @@ After a succesful test, the results are then recorded into iBLIS. The page can b
 
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test that whose results are inn.
-3. Click on the m![Enter results button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2016.PNG) button  to feed the results into the system.
+3. Click on the ![Enter results button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2016.PNG) button  to feed the results into the system.
 
 ![Entering results](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/Enter%20results%20kblis%208.PNG)
 
