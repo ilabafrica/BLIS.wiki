@@ -105,6 +105,6 @@ Once the test is verified, is can be given `verified indicator` on the system by
 1. Click on the `Tests` link on the side bar navigation menu on the left of the screen.
 2. Select the test whose results are to be verified and test status is `completed`.
 3. Click on the button `Verify` to proceed to the test details page.
-4. Click on the button `![button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2015.PNG)` on the test details page to commit the verification.
+4. Click on the button ![button](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2015.PNG) on the test details page to commit the verification.
 ![verified](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kblis%2014.PNG)
 
