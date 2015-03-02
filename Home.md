@@ -133,6 +133,13 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. A feature should pass all tests before it is merged into the master branch
 
 [Back to Top](#table-of-contents)
+## Feature check list
+
+- [ ] Tests for the models and controllers where applicable
+- [ ] Adding Access controls where applicable
+- [ ] Updating the wiki with relevant info about the feature.
+
+[Back to Top](#table-of-contents)
 # Database Model
 ![BLIS Database Design Documentation](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.png)
 Download: [PDF](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.pdf) [PNG](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS-DB-Model.png) [MWB](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/kBLIS.mwb)
