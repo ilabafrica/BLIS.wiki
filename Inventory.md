@@ -1,6 +1,10 @@
 # Introduction
 The inventory module deal with the laboratory commodities from when they are received from suppliers to issuing to different locations within the hospital as well as stock taking (capturing the physical count) of the laboratory commodities.
-In order to have a standard naming for commodities, unit of issue and suppliers, There are three interfaces which include commodities, metrics and suppliers respectively where the name and descriptions are captured.
+In order to have a standard naming for commodities, units of issue and suppliers, There are three interfaces which include commodities, metrics and suppliers respectively where the name and descriptions are captured.
+
+Commodities are the drugs, reagents and equipments required in the laboratory.
+Metrics or unit of issue is the unit or quantity in which commodities or items are procured, stored, and and issued. For example in kilograms, milligrams(100mg) etc.
+Suppliers are the companies or organizations that supply the laboratory with commodities.
 
 ## Components
 The module consists of three components
