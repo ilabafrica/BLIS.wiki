@@ -3,6 +3,7 @@ The inventory module deal with the laboratory commodities from when they are rec
 In order to have a standard naming for commodities, units of issue and suppliers, There are three interfaces which include commodities, metrics and suppliers respectively where the name and descriptions are captured.
 
 Commodities are the drugs, reagents and equipments required in the laboratory.
+
 Metrics or unit of issue is the unit or quantity in which commodities or items are procured, stored, and and issued. For example in kilograms, milligrams(100mg) etc.
 Suppliers are the companies or organizations that supply the laboratory with commodities.
 
