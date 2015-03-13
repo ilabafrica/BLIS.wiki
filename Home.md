@@ -126,6 +126,7 @@ This applies to Controllers, Models, migration and seeding classes, ...
 1. Once fixed, create a pull request asking a specific person to review the feature.
 1. Reviewed and approved features should be merged back to the master and the branch deleted.
 1. You can link to a line of code, or a section of code by reading [here](https://gist.github.com/briankip/c2fb1d40873fc644ed66)
+1. There are config files that you want to change but don't want to commit, i.e `/app/config/app.php` and `/app/config/database.php` you can prevent yourself from accidentally commiting these files by doing `git update-index --assume-unchanged /path/to/file.ext` your changes will no longer be tracked. Read more [here] (http://archive.robwilkerson.org/2010/03/02/git-tip-ignore-changes-to-tracked-files/). 
 
 [Back to Top](#table-of-contents)
 ## Tests
