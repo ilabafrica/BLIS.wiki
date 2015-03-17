@@ -14,7 +14,7 @@ All words in the Views should be placed in `messages.php`, custom validation mes
 
 1. Pluralization? In `messages.php` add `'user' => 'User|Users'`
 
-   - In the view do  `{{ Lang::choice('messages.permission', 2) }}` the second parameter is if you want plural or single, 2 means the plural
+   - In the view do  `{{ Lang::choice('messages.permission', 2) }}` the second parameter is if you want plural(2+) or single(1)
 
 More info in the [laravel docs here](http://laravel.com/docs/localization)
 
