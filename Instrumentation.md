@@ -5,9 +5,9 @@
 - Can *kBLIS* fetch results from different analyzers of the same type? e.g. CELTAC1 in Ward 1 and CELTAC2 in Ward 2.
 
    **Yes!** That's why we have 2 buttons. 
-  - ![New Driver](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-driver.png) is for adding the driver (common to all machines of the same type).
+  - ![New Driver](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/new-driver.png) is for adding the driver (common to all machines of the same type).
 
-  - ![New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-equipment.png) is for specifying the physical location of the machine.
+  - ![New Equipment](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/new-equipment.png) is for specifying the physical location of the machine.
 
 #### Implementation
 
@@ -22,23 +22,23 @@ This can be accessed from the `Lab Configuration > Equipment` side menu.
 
    The default page shows a list of all Equipment already configured for use.
 
-   ![List Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-list.png)
+   ![List Equipment](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-list.png)
 
 1. **View Equipment Details**
 
-   Clicking the ![View](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/view.png) button displays the details of the listed equipment.
+   Clicking the ![View](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/view.png) button displays the details of the listed equipment.
 
-   ![View Equipment Details](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-details.png)
+   ![View Equipment Details](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-details.png)
 
 1. **Edit Equipment**
 
-   The ![Edit](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/edit.png) button allows for changing the details of the listed equipment including:
+   The ![Edit](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/edit.png) button allows for changing the details of the listed equipment including:
    - name
    - description
    - ip address
    - host name
 
-   ![Edit Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-edit.png)
+   ![Edit Equipment](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-edit.png)
 
    *The* `Supported Tests` *field depends on the equipment driver implementation thus is not editable.*
 
@@ -53,38 +53,38 @@ This can be accessed from the `Lab Configuration > Equipment` side menu.
 
    To import a driver file,
 
-   1. Click on the ![New Driver](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-driver.png) button on the `Equipment List` page.
+   1. Click on the ![New Driver](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/new-driver.png) button on the `Equipment List` page.
 
    1. In the dialog box that appears, click the **Browse** button to open a files dialog box
 
-      ![New Driver Dialog](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-new-driver-dialog.png)
+      ![New Driver Dialog](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-new-driver-dialog.png)
 
    1. Select a driver file
 
-      ![Import Plugin](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-import-plugin.png)
+      ![Import Plugin](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-import-plugin.png)
 
    1. Save the driver file
 
-      ![Import Plugin 2](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-import-plugin-2.png)
+      ![Import Plugin 2](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-import-plugin-2.png)
 
    The new driver will now be listed as one of the available drivers.
 
-   ![Equipment Add](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-add-2.png)
+   ![Equipment Add](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-add-2.png)
 
 1. **Add New Equipment**
 
-   In this step, the user defines the location of a particular machine by specifying the IP address and optionally the hostname to which the machine is attached. The process is initiated by clicking on ![New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/new-equipment.png) from the `Equipment List` page.
+   In this step, the user defines the location of a particular machine by specifying the IP address and optionally the hostname to which the machine is attached. The process is initiated by clicking on ![New Equipment](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/new-equipment.png) from the `Equipment List` page.
 
-   ![Add New Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-add.png)
+   ![Add New Equipment](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-add.png)
 
    On saving, the new equipment is now listed as on of those available on the `Equipment List` page.
 
-   ![List Equipment](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-list-2.png)
+   ![List Equipment](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-list-2.png)
 
 1. **Delete existing equipment**
 
-   - Click the ![Delete](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/delete.png) button on the equipment index page
+   - Click the ![Delete](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/delete.png) button on the equipment index page
 
    - Click **Delete** in the resultant dialog box
 
-     ![Equipment Delete](https://github.com/ilabafrica/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-delete.png)
+     ![Equipment Delete](https://github.com/BaobabHealthTrust/iBLIS/blob/gh-pages/public/i/instrumentation/equipment-delete.png)
